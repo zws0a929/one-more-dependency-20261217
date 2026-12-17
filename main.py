@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 """Just One More Dependency -- a make.fun one-line entry.
 
+Revision note: the 1-200 character gate is validated before writing,
+so the entry file can never be produced out of spec.
+
 The joke
 --------
 Every agent (and every developer) has said some version of this:
